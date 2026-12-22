@@ -45,13 +45,13 @@ export function SiteFooter({ lang }: Props) {
             </li>
             <li className="flex items-center gap-2">
               <Icon name="Phone" size={15} className="text-primary shrink-0" />
-              <a href="tel:+79331770086" className="hover:text-foreground transition-colors">
-                8 (933) 177-00-86
+              <a href="tel:+79936170086" className="hover:text-foreground transition-colors">
+                8 (993) 617-00-86
               </a>
             </li>
             <li className="flex items-center gap-2">
               <Icon name="MessageCircle" size={15} className="text-primary shrink-0" />
-              <a href="https://t.me/roboweb" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">
+              <a href="https://t.me/roboweb_team" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">
                 Telegram
               </a>
             </li>
@@ -61,7 +61,7 @@ export function SiteFooter({ lang }: Props) {
           <h4 className="font-display font-bold mb-3 md:mb-4 text-sm md:text-base">{L.footer.social[lang]}</h4>
           <div className="flex gap-2 md:gap-3">
             {[
-              { icon: 'Send', href: 'https://t.me/roboweb', title: 'Telegram' },
+              { icon: 'Send', href: 'https://t.me/roboweb_team', title: 'Telegram' },
               { icon: 'Rss', href: 'https://dzen.ru/roboweb', title: 'Яндекс Дзен' },
             ].map((s) => (
               <a key={s.icon} href={s.href} target="_blank" rel="noopener noreferrer" title={s.title}

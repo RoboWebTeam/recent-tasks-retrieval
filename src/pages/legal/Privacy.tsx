@@ -106,7 +106,7 @@ export default function Privacy() {
           OGRNIP: 324508100357892<br />
           TIN: 501210007760<br />
           Email: roboweb.site@yandex.ru<br />
-          Phone: +7 (933) 177-00-86
+          Phone: +7 (993) 617-00-86
         </p>
       </LegalPageLayout>
     );
@@ -224,7 +224,7 @@ export default function Privacy() {
         ОГРНИП: 324508100357892<br />
         ИНН: 501210007760<br />
         Email: roboweb.site@yandex.ru<br />
-        Телефон: 8 (933) 177-00-86
+        Телефон: 8 (993) 617-00-86
       </p>
     </LegalPageLayout>
   );
